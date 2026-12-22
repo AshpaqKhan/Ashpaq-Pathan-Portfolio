@@ -6,12 +6,14 @@ import { JourneySection } from "@/components/sections/journey-section";
 import { ContactSection } from "@/components/sections/contact-section";
 
 export default function Home() {
-  return <main>
-    <HeroSection />
-    <AboutSection />
-    <SkillsSection />
-    <ProjectGrid />
-    <JourneySection />
-    <ContactSection />
-  </main>;
+  return (
+    <main>
+      <HeroSection />
+      <AboutSection />
+      <SkillsSection />
+      <ProjectGrid />
+      <JourneySection />
+      <ContactSection />
+    </main>
+  );
 }

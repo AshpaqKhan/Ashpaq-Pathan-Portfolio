@@ -6,4 +6,4 @@ build
 !.env.example
 .vercel
 *.log
-.DS_Store
+.DS_Store*.tsbuildinfo
