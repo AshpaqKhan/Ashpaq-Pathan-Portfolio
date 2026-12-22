@@ -1766,3 +1766,194 @@ a:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Mobile layout refinement: tighter rhythm and clearer project actions. */
+@media (max-width: 700px) {
+  .section {
+    padding-block: 58px;
+  }
+
+  .section-heading {
+    margin-bottom: 25px;
+  }
+
+  .section-heading h2 {
+    margin-block: 10px;
+    line-height: 1.12;
+  }
+
+  .section-heading p {
+    margin-top: 10px;
+    line-height: 1.65;
+  }
+
+  .about-layout {
+    gap: 25px;
+  }
+
+  .info-card {
+    padding: 20px;
+  }
+
+  .compact-info {
+    padding: 17px 20px;
+  }
+
+  .skill-card {
+    padding: 17px;
+  }
+
+  .fine-print {
+    margin-top: 14px;
+  }
+
+  .project-grid {
+    gap: 14px;
+  }
+
+  .project-card-top {
+    padding: 15px 16px 0;
+  }
+
+  .project-art {
+    height: 128px;
+    margin: 12px 15px 0;
+  }
+
+  .project-copy {
+    padding: 15px 16px 17px;
+  }
+
+  .project-title-row {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 5px 12px;
+  }
+
+  .project-title-row h3 {
+    flex: 1 1 100%;
+    font-size: 17px;
+    line-height: 1.3;
+  }
+
+  .project-open-link,
+  .project-link-note {
+    flex: 0 1 auto;
+    text-align: left;
+  }
+
+  .project-copy > p {
+    margin-block: 9px 11px;
+    line-height: 1.65;
+  }
+
+  .project-status {
+    margin-top: 12px;
+    padding-top: 10px;
+  }
+
+  .timeline-item {
+    padding-bottom: 25px;
+  }
+
+  .timeline-copy h3 {
+    margin-block: 6px;
+    font-size: 16px;
+    line-height: 1.35;
+  }
+
+  .timeline-copy p {
+    line-height: 1.6;
+  }
+
+  .contact-section {
+    padding: 58px 0 22px;
+  }
+
+  .contact-section h2 {
+    margin: 14px 0;
+    font-size: clamp(38px, 9.5vw, 54px);
+    line-height: 1.04;
+  }
+
+  .contact-section > div > p {
+    margin-block: 10px;
+    line-height: 1.65;
+  }
+
+  .contact-cta {
+    margin-top: 14px;
+  }
+
+  .footer-bottom {
+    gap: 14px;
+    margin-top: 38px;
+    padding-top: 17px;
+  }
+}
+
+@media (max-width: 440px) {
+  .section {
+    padding-block: 50px;
+  }
+
+  .hero-content {
+    padding-top: 30px;
+    padding-bottom: 38px;
+  }
+
+  .hero-kicker {
+    margin-top: 23px;
+  }
+
+  .hero-role {
+    margin-top: 14px;
+    line-height: 1.5;
+  }
+
+  .hero-socials {
+    margin-top: 22px;
+  }
+
+  .scene {
+    height: 315px;
+  }
+
+  .scene-canvas {
+    transform: translate(-50%, -50%) scale(0.55);
+  }
+
+  .section-heading {
+    margin-bottom: 22px;
+  }
+
+  .about-layout {
+    gap: 22px;
+  }
+
+  .skill-grid {
+    gap: 10px;
+  }
+
+  .project-art {
+    height: 116px;
+  }
+
+  .art-window {
+    transform: rotate(-5deg) scale(0.9);
+  }
+
+  .timeline-item {
+    padding-bottom: 21px;
+  }
+
+  .contact-section {
+    padding-top: 50px;
+  }
+
+  .footer-bottom {
+    margin-top: 32px;
+  }
+}
