@@ -7,13 +7,18 @@ import { ContactSection } from "@/components/sections/contact-section";
 
 export default function Home() {
   return (
-    <main>
-      <HeroSection />
-      <AboutSection />
-      <SkillsSection />
-      <ProjectGrid />
-      <JourneySection />
-      <ContactSection />
-    </main>
+    <>
+      <a className="skip-link" href="#main-content">
+        Skip to content
+      </a>
+      <main id="main-content">
+        <HeroSection />
+        <AboutSection />
+        <SkillsSection />
+        <ProjectGrid />
+        <JourneySection />
+        <ContactSection />
+      </main>
+    </>
   );
 }

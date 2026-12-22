@@ -63,7 +63,8 @@ export const projects = [
       "A configurable restaurant management platform concept covering billing, GST calculations, orders, inventory and analytics, designed for offline-first operations across devices.",
     stack: ["TypeScript", "PostgreSQL", "Node.js", "Angular"],
     status: "In development",
-    href: "https://github.com/AshpaqKhan",
+    href: null,
+    linkLabel: "Private project",
     featured: true,
   },
   {
@@ -73,7 +74,8 @@ export const projects = [
       "Hands-on AWS networking practice, including a VPC, public subnets, Internet Gateway, EC2 instance and security group configuration.",
     stack: ["AWS", "EC2", "VPC", "Ubuntu"],
     status: "Hands-on lab",
-    href: "https://github.com/AshpaqKhan",
+    href: null,
+    linkLabel: "Lab notes not published",
     featured: true,
   },
   {
@@ -83,7 +85,8 @@ export const projects = [
       "A voice-first conversational assistant concept with a Flutter mobile application foundation and a focus on natural, contextual interactions.",
     stack: ["Flutter", "Dart", "AI"],
     status: "Concept / prototype",
-    href: "https://github.com/AshpaqKhan",
+    href: null,
+    linkLabel: "Prototype · not publicly linked",
     featured: false,
   },
   {
@@ -94,16 +97,29 @@ export const projects = [
     stack: ["Langflow", "Astra DB", "IBM watsonx.ai"],
     status: "Project work",
     href: "https://github.com/AshpaqKhan/Astra-DB-Rag-langflow",
+    linkLabel: "View repository",
     featured: false,
   },
   {
-    name: "Cyber Threat Dashboard",
-    category: "Cybersecurity · Data Visualisation",
+    name: "Cybersecurity & Instagram Dashboards",
+    category: "Cybersecurity · Data Analytics",
     description:
-      "A Streamlit dashboard project for exploring and visualising cyber threat data.",
-    stack: ["Python", "Streamlit", "Data Visualisation"],
+      "A Streamlit application combining web-traffic threat analysis with Instagram influencer analytics, including anomaly detection, classification and engagement prediction.",
+    stack: ["Python", "Streamlit", "Pandas", "scikit-learn"],
     status: "Project work",
-    href: "https://github.com/AshpaqKhan",
+    href: "https://github.com/AshpaqKhan/Insta-Cyber-Dashboard",
+    linkLabel: "View repository",
+    featured: false,
+  },
+  {
+    name: "Cybersecurity Threat Detection",
+    category: "Cybersecurity · Machine Learning",
+    description:
+      "Analyses AWS CloudWatch web-traffic logs with anomaly-detection and classification models, then generates PDF and HTML reports of suspicious activity.",
+    stack: ["Python", "Pandas", "scikit-learn", "AWS CloudWatch"],
+    status: "Project work",
+    href: "https://github.com/AshpaqKhan/Cybersecurity-Threat-Detection",
+    linkLabel: "View repository",
     featured: false,
   },
   {
@@ -114,6 +130,7 @@ export const projects = [
     stack: ["Angular", "TypeScript", "Web Design"],
     status: "Project work",
     href: "https://vmission-website-redesign.vercel.app/",
+    linkLabel: "Live demo",
     featured: false,
   },
 ] as const;
