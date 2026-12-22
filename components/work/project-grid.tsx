@@ -9,7 +9,7 @@ export function ProjectGrid() {
         <SectionHeading
           eyebrow="SELECTED WORK"
           title="Things I’ve been building."
-          detail="A mix of software products, cloud labs and experiments. Each card links to a relevant project destination; repository-specific links can be refined as projects are published."
+          detail="A selection of software, cloud and AI work. Public repositories and live demos are linked; private and early-stage work is labelled clearly."
         />
         <div className="project-grid">
           {projects.map((project, index) => (
@@ -46,14 +46,19 @@ export function ProjectGrid() {
               <div className="project-copy">
                 <div className="project-title-row">
                   <h3>{project.name}</h3>
-                  <a
-                    href={project.href}
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label={`Open ${project.name}`}
-                  >
-                    <ArrowUpRight size={19} />
-                  </a>
+                  {project.href ? (
+                    <a
+                      className="project-open-link"
+                      href={project.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${project.linkLabel}: ${project.name}`}
+                    >
+                      {project.linkLabel} <ArrowUpRight size={15} />
+                    </a>
+                  ) : (
+                    <span className="project-link-note">{project.linkLabel}</span>
+                  )}
                 </div>
                 <p>{project.description}</p>
                 <div className="tag-list">
